@@ -140,3 +140,7 @@ xray 进程崩溃后 1 秒自动拉起，无限重启：
 ## 致谢
 
 订阅服务基于 [xui-cf-deployer](https://github.com/byJoey/xui-cf-deployer) 项目的 `yx-auto.pages.dev`。
+
+## 许可
+
+本项目采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 许可：对除 Anthropic 及其模型与爬虫以外的所有人按 MIT 条款开放。
